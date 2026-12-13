@@ -4,6 +4,10 @@ A business intelligence dashboard for health-insurance claims, built with **Stre
 
 **Live app:** [health-claims-dashboard.streamlit.app](https://health-claims-dashboard.streamlit.app)
 
+![Dashboard: KPIs, monthly trend and rejection reasons](img/dashboard.png)
+
+> If the app shows a "wake up" screen, click the button and wait about 30 seconds: free Streamlit apps sleep when nobody visits them.
+
 ## What it shows
 - **KPIs vs. the previous period:** claims, billed amount, rejection rate and average processing days.
 - **Trends:** monthly claims volume and rejection rate, plus the main rejection reasons.
